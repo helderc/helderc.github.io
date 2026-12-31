@@ -172,7 +172,7 @@
     "href": "posts/bin-software-from-scratch.html",
     "title": "Writing Software in Machine Code From Scratch",
     "section": "",
-    "text": "My article, “Writing Software in Machine Code From Scratch” has been accepted and presented in the 2026 Autumn edition of the 2600 Hacker Quarterly Magazine.\n\n\n\n2600 2026 Autumn Edition\n\n\nBrief description:\n\nA hands-on exploration of low-level programming that takes the reader through the process of creating a working DOS .COM program directly in machine code, without relying on an assembler or compiler. The article revisits the fundamentals of x86 architecture, memory addressing, and instruction encoding, embracing the curiosity, experimentation, and hands-on learning that have long been part of hacker culture."
+    "text": "My article, “Writing Software in Machine Code From Scratch” has been published in the 2026 Autumn edition of the 2600 Hacker Quarterly Magazine.\n\n\n\n2600 2026 Autumn Edition\n\n\nBrief description:\n\nA hands-on exploration of low-level programming that takes the reader through the process of creating a working DOS .COM program directly in machine code, without relying on an assembler or compiler. The article revisits the fundamentals of x86 architecture, memory addressing, and instruction encoding, embracing the curiosity, experimentation, and hands-on learning that have long been part of hacker culture."
   },
   {
     "objectID": "posts/exp-bn-mass-classification.html",
