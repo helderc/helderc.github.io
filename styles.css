@@ -5,3 +5,10 @@ div.quarto-about-jolla {
 }
 
 
+div.quarto-about-jolla main {
+    text-align: left;
+}
+
+div.quarto-about-jolla h2, div.quarto-about-jolla .h2 {
+    text-align: center;
+}
