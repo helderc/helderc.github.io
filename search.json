@@ -147,6 +147,13 @@
     "text": "My latest research paper, “Mammographic Lesion Segmentation with Lightweight Models: A Comparative Study” has been published on arXiv and Gist.Science.\nIt has also been submitted to a scientific journal, where it will undergo the process of peer review..\nTo understand what was done and why that is important, check the abstract:\n\nBreast cancer is a leading cause of cancer-related mortality among women worldwide, with mammography as the primary screening tool. While deep learning models have shown strong performance in lesion segmentation, most rely on computationally intensive architectures that limit their use in resource-constrained environments. This study evaluates the performance and efficiency of lightweight models for mammographic lesion segmentation. Architectures including MobileNetV2, EfficientNet Lite, ENet, and Fast-SCNN were compared against a U-Net baseline using the INbreast dataset with 5-fold cross-validation. Performance was assessed using Dice score, Intersection over Union (IoU), and Recall, alongside model complexity. MobileNetV2 with Squeeze-and-Excitation (SCSE) achieved the best performance, with a Dice score of 0.5766 while using approximately 75% fewer parameters than U-Net. Cross-dataset evaluation on the DMID dataset showed reduced accuracy due to domain shift but preserved recall. These results demonstrate that lightweight architectures offer a practical balance between performance and efficiency for deployable CAD systems."
   },
   {
+    "objectID": "oldindex.html",
+    "href": "oldindex.html",
+    "title": "Helder's Web Page",
+    "section": "",
+    "text": "Explainable Bayesian Network Classification of Breast Lesions Using Optimized Radiomic Features\n\n\n\n\n\n\nbreast cancer\n\n\npaper\n\n\nbayesian networks\n\n\nconference\n\n\n\n\n\n\n\n\n\nDec 23, 2026\n\n\nHelder\n\n\n\n\n\n\n\n\n\n\n\n\nWriting Software in Machine Code From Scratch\n\n\n\n\n\n\nprogramming\n\n\narticle\n\n\nmagazine\n\n\n2600\n\n\n\n\n\n\n\n\n\nOct 7, 2026\n\n\nHelder\n\n\n\n\n\n\n\n\n\n\n\n\nBreast Cancer Segmentation with Small Deep Learning Models\n\n\n\n\n\n\nbreast cancer\n\n\npaper\n\n\ndeep learning\n\n\n\n\n\n\n\n\n\nApr 25, 2026\n\n\nHelder\n\n\n\n\n\n\n\n\n\n\n\n\nSurvival Analysis\n\n\n\n\n\n\nlinux\n\n\ncode\n\n\nBBB\n\n\n\n\n\n\n\n\n\nJul 27, 2025\n\n\nHelder\n\n\n\n\n\n\n\n\n\n\n\n\nWi-Fi on BeagleBone Black: how to make the Realtek RTL8188GU dongle work\n\n\n\n\n\n\nlinux\n\n\ncode\n\n\nBBB\n\n\n\n\n\n\n\n\n\nJul 27, 2025\n\n\nHelder\n\n\n\n\n\n\n\n\n\n\n\n\nExecutable Optimization\n\n\n\n\n\n\ncode\n\n\nanalysis\n\n\n\nSome hints on code optimization aiming a small executable\n\n\n\n\n\nSep 28, 2024\n\n\nHelder\n\n\n\n\n\n\nNo matching items"
+  },
+  {
     "objectID": "index.html",
     "href": "index.html",
     "title": "Helder C. R. Oliveira, Ph.D.",
@@ -161,11 +168,11 @@
     "text": "Recent Posts"
   },
   {
-    "objectID": "oldindex.html",
-    "href": "oldindex.html",
-    "title": "Helder's Web Page",
+    "objectID": "posts/bin-software-from-scratch.html",
+    "href": "posts/bin-software-from-scratch.html",
+    "title": "Writing Software in Machine Code From Scratch",
     "section": "",
-    "text": "Explainable Bayesian Network Classification of Breast Lesions Using Optimized Radiomic Features\n\n\n\n\n\n\nbreast cancer\n\n\npaper\n\n\nbayesian networks\n\n\nconference\n\n\n\n\n\n\n\n\n\nDec 23, 2026\n\n\nHelder\n\n\n\n\n\n\n\n\n\n\n\n\nBreast Cancer Segmentation with Small Deep Learning Models\n\n\n\n\n\n\nbreast cancer\n\n\npaper\n\n\ndeep learning\n\n\n\n\n\n\n\n\n\nApr 25, 2026\n\n\nHelder\n\n\n\n\n\n\n\n\n\n\n\n\nSurvival Analysis\n\n\n\n\n\n\nlinux\n\n\ncode\n\n\nBBB\n\n\n\n\n\n\n\n\n\nJul 27, 2025\n\n\nHelder\n\n\n\n\n\n\n\n\n\n\n\n\nWi-Fi on BeagleBone Black: how to make the Realtek RTL8188GU dongle work\n\n\n\n\n\n\nlinux\n\n\ncode\n\n\nBBB\n\n\n\n\n\n\n\n\n\nJul 27, 2025\n\n\nHelder\n\n\n\n\n\n\n\n\n\n\n\n\nExecutable Optimization\n\n\n\n\n\n\ncode\n\n\nanalysis\n\n\n\nSome hints on code optimization aiming a small executable\n\n\n\n\n\nSep 28, 2024\n\n\nHelder\n\n\n\n\n\n\nNo matching items"
+    "text": "My article, “Writing Software in Machine Code From Scratch” has been accepted and presented in the 2026 Autumn edition of the 2600 Hacker Quarterly Magazine.\n\n\n\n2600 2026 Autumn Edition\n\n\nBrief description:\n\nA hands-on exploration of low-level programming that takes the reader through the process of creating a working DOS .COM program directly in machine code, without relying on an assembler or compiler. The article revisits the fundamentals of x86 architecture, memory addressing, and instruction encoding, embracing the curiosity, experimentation, and hands-on learning that have long been part of hacker culture."
   },
   {
     "objectID": "posts/exp-bn-mass-classification.html",

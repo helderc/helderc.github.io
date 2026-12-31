@@ -1,8 +1,9 @@
 [
   {
-    "listing": "/index.html",
+    "listing": "/oldindex.html",
     "items": [
       "/posts/exp-bn-mass-classification.html",
+      "/posts/bin-software-from-scratch.html",
       "/posts/breast-cancer-segmentation-small-models.html",
       "/posts/survival-analysis.html",
       "/posts/rtl8188gu_bbb.html",
@@ -10,9 +11,10 @@
     ]
   },
   {
-    "listing": "/oldindex.html",
+    "listing": "/index.html",
     "items": [
       "/posts/exp-bn-mass-classification.html",
+      "/posts/bin-software-from-scratch.html",
       "/posts/breast-cancer-segmentation-small-models.html",
       "/posts/survival-analysis.html",
       "/posts/rtl8188gu_bbb.html",
